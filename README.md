@@ -176,4 +176,4 @@ It's about understanding what they can do, recognizing where they fall short, ex
 
 ---
 
-*An AI literacy and public learning initiative developed in collaboration with Future World Allince. Individual research, platform testing, prompt development, challenge documentation, and public knowledge sharing contributed by Jeseena.*
+*An AI literacy and public learning initiative developed for Future World Alliance Advent Calendar 2026. Individual research, platform testing, prompt development, challenge documentation, and public knowledge sharing contributed by Jeseena.*
