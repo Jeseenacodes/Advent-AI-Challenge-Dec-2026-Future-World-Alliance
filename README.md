@@ -111,9 +111,6 @@ advent-ai-challenge/
 │   ├── 14-canva-year-in-gratitude.md
 │   └── 15-clay-gift-planner.md
 │
-├── resources/
-│   └── participation-tracker.xlsx
-│
 ├── assets/
 │   └── challenge-thumbnails/
 │
